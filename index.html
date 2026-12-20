@@ -258,36 +258,82 @@
             margin-bottom: 15px;
         }
 
-        /* CONTACT SECTION */
+        
+/* CONTACT SECTION */
+#contact {
+    padding: 60px 8%;
+    background: #f4f7fb;
+    text-align: center;
+}
 
-        .contact {
-            padding: 75px 6%;
-            text-align: center;
-            background-color: #F2F5F9;
-        }
+#contact h2 {
+    color: #003366;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
 
-        .contact h2 {
-            color: #102B50;
-            font-size: 32px;
-            margin-bottom: 20px;
-        }
+.contact-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+    text-align: left;
+}
 
-        .contact p {
-            margin-bottom: 15px;
-        }
+.contact-info,
+.map {
+    flex: 1;
+}
 
-        /* FOOTER */
+.contact-info p {
+    margin: 20px 0;
+    font-size: 16px;
+}
 
-        footer {
-            background-color: #102B50;
-            color: white;
-            padding: 30px;
-            text-align: center;
-        }
+.contact-info a {
+    color: #0056a6;
+    text-decoration: none;
+}
 
-        footer p {
-            font-size: 14px;
-        }
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.map iframe {
+    border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+}
 
         /* RESPONSIVE DESIGN */
 
@@ -348,7 +394,7 @@
         <nav>
 
             <div class="logo">
-                <img src="images/logo.jpg" alt="ZCSS Logo">
+                <img src="logo.jpg" alt="ZCSS Logo">
             </div>
 
             <div class="menu">
@@ -393,7 +439,7 @@
     <section class="about" id="about">
 
         <div class="about-image">
-            <img src="images/about.jpeg" alt="Our School">
+            <img src="about.jpeg" alt="Our School">
         </div>
 
         <div class="about-content">
@@ -432,7 +478,7 @@
 
             <div class="card">
 
-                <img src="images/science.jpeg" alt="Science">
+                <img src="science.jpeg" alt="Science">
 
                 <div class="card-content">
 
@@ -452,7 +498,7 @@
 
             <div class="card">
 
-                <img src="images/business.jpeg" alt="Business">
+                <img src="business.jpeg" alt="Business">
 
                 <div class="card-content">
 
@@ -472,7 +518,7 @@
 
             <div class="card">
 
-                <img src="images/arts.jpeg" alt="Arts">
+                <img src="arts.jpeg" alt="Arts">
 
                 <div class="card-content">
 
@@ -538,33 +584,71 @@
     </section>
 
 
-    <!-- CONTACT -->
+    
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Get in touch with Zanzibar Commercial Secondary School.</p>
 
-    <section class="contact" id="contact">
+    <div class="contact-container">
 
-        <h2>Contact Us</h2>
+        <div class="contact-info">
 
-        <p>We would love to hear from you.</p>
+            <p>📞 Phone:
+                <a href="https://wa.me/255XXXXXXXXX" target="_blank">
+                    Contact us on WhatsApp
+                </a>
+            </p>
 
-        <p>Email: Add official school email</p>
+            <p>📧 Email:
+                <a href="mailto:school-email@example.com">
+                    Send us an Email
+                </a>
+            </p>
 
-        <p>Phone: Add official school phone number</p>
+            <p>📍 Location:
+                <a href="https://www.google.com/maps/search/?api=1&query=-6.18644%2C39.22209"
+                   target="_blank">
+                    Mombasa, Zanzibar
+                </a>
+            </p>
 
-        <p>Location: Zanzibar, Tanzania</p>
+            <p>🕒 Office Hours: Monday - Friday</p>
 
-    </section>
+        </div>
+
+        <div class="map">
+            <iframe
+                src="https://maps.google.com/maps?q=-6.18644,39.22209&z=15&output=embed"
+                width="100%"
+                height="300"
+                style="border:0;"
+                loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+</section>
 
 
-    <!-- FOOTER -->
+<!-- FOOTER -->
+<footer class="footer">
 
-    <footer>
+    <h3>Zanzibar Commercial Secondary School</h3>
 
-        <p>
-            &copy; 2026 Zanzibar Commercial Secondary School.
-            All Rights Reserved.
-        </p>
+    <p>Education for a Better Future.</p>
 
-    </footer>
+    <div class="social-links">
+        <a href="https://wa.me/255XXXXXXXXX">WhatsApp</a>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+    </div>
 
+    <p>
+        &copy; 2026 Zanzibar Commercial Secondary School.
+        All Rights Reserved.
+    </p>
+
+</footer>
 </body>
 </html>
